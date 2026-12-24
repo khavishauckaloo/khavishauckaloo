@@ -19,7 +19,6 @@ I’m **Khavish Auckaloo**, a full-stack developer based in Mauritius. I work ma
 | :--- | :--- |
 | [**Tuckbox**](https://github.com/khavishauckaloo/tuckbox) | Clipboard and text snippet manager with a global keyboard shortcut. |
 | [**Memory Assist**](https://github.com/khavishauckaloo/memory_asst) | Record what you do on your computer and replay it, once or on a schedule. |
-| [**Quietude**](https://github.com/khavishauckaloo/quietude) | Offline voice assistant for Linux that runs entirely on your own machine. |
 | [**Venvyard**](https://github.com/khavishauckaloo/venvyard) | Manage every Python virtual environment from one place. |
 | [**Camaloop**](https://github.com/khavishauckaloo/camaloop) | Live webcam effects, published as a virtual camera. |
 
