@@ -22,7 +22,6 @@ I’m **Khavish Auckaloo**, a full-stack developer based in Mauritius. I work ma
 | [**Quietude**](https://github.com/khavishauckaloo/quietude) | Offline voice assistant for Linux that runs entirely on your own machine. |
 | [**Venvyard**](https://github.com/khavishauckaloo/venvyard) | Manage every Python virtual environment from one place. |
 | [**Camaloop**](https://github.com/khavishauckaloo/camaloop) | Live webcam effects, published as a virtual camera. |
-| [**Quenchkey**](https://github.com/khavishauckaloo/quenchkey) | Encrypted file vaults that expire on rules you set. |
 
 Want to see them before you read any code? Screenshots, plain-English descriptions and downloads are on my website.
 
