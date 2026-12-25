@@ -11,18 +11,9 @@
 
 ## About
 
-I’m **Khavish Auckaloo**, a full-stack developer based in Mauritius. I work mainly with Python and Linux, and build open-source tools for everyday tasks.
+I’m **Khavish Auckaloo**, a Linux & DevOps and Python full-stack developer based in Mauritius. I build, test and release open-source tools for everyday tasks.
 
-## Featured projects
-
-| Project | Description |
-| :--- | :--- |
-| [**Tuckbox**](https://github.com/khavishauckaloo/tuckbox) | Clipboard and text snippet manager with a global keyboard shortcut. |
-| [**Memory Assist**](https://github.com/khavishauckaloo/memory_asst) | Record what you do on your computer and replay it, once or on a schedule. |
-| [**Venvyard**](https://github.com/khavishauckaloo/venvyard) | Manage every Python virtual environment from one place. |
-| [**Camaloop**](https://github.com/khavishauckaloo/camaloop) | Live webcam effects, published as a virtual camera. |
-
-Want to see them before you read any code? Screenshots, plain-English descriptions and downloads are on my website.
+My best projects are pinned below. For screenshots, plain-English descriptions and downloads, visit my website.
 
 **[Explore the projects on my website →](https://khavishauckaloo.github.io/projects.html)**
 
